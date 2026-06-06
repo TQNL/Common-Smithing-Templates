@@ -65,5 +65,33 @@
       ]
     }
   ],
-  "random_sequence": "minecraft:entities/evoker"
+  "random_sequence": "minecraft:entities/evoker",
+  "__smithed__": {
+    "rules": [
+      {
+        "type": "append",
+        "target": "pools",
+        "source": {
+          "value": {
+            "rolls": 1,
+            "entries": [
+              {
+                "type": "minecraft:item",
+                "name": "minecraft:vex_armor_trim_smithing_template",
+                "conditions": [
+                  {
+                    "condition": "minecraft:killed_by_player"
+                  },
+                  {
+                    "condition": "minecraft:random_chance",
+                    "chance": 0.5
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
 }

@@ -121,5 +121,33 @@
       ]
     }
   ],
-  "random_sequence": "minecraft:entities/husk"
+  "random_sequence": "minecraft:entities/husk",
+  "__smithed__": {
+    "rules": [
+      {
+        "type": "append",
+        "target": "pools",
+        "source": {
+          "value": {
+            "rolls": 1,
+            "entries": [
+              {
+                "type": "minecraft:item",
+                "name": "minecraft:dune_armor_trim_smithing_template",
+                "conditions": [
+                  {
+                    "condition": "minecraft:killed_by_player"
+                  },
+                  {
+                    "condition": "minecraft:random_chance",
+                    "chance": 0.2
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
 }

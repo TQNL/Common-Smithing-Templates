@@ -1,6 +1,16 @@
 {
-    "pack":{
-        "pack_format": 48,
-        "description": "Makes some of the rarest armor templates more common with various methods. By ThijquintNL."
+  "pack": {
+    "pack_format": 71,
+    "description": "Makes some of the rarest armor templates more common with various methods. By ThijquintNL.",
+    "min_format": 71,
+    "max_format": 9999,
+    "supported_formats": {
+      "min_inclusive": 71,
+      "max_inclusive": 9999
     }
+  },
+  "id": "common-smithing-templates",
+  "__smithed__": {
+    "override": false
+  }
 }

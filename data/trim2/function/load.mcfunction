@@ -1,2 +1,2 @@
-tellraw @a {"text": "Loaded Common Trim Templates","color": "#00FF00"}
-scoreboard objectives add trim2_chance dummy
+tellraw @a {text:"Loaded Common Smithing Templates",color:"#00FF00"}
+scoreboard objectives add cst.chance dummy
